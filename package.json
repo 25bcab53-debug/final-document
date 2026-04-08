@@ -1,0 +1,23 @@
+{
+  "name": "portfolio-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend for portfolio contact form",
+  "main": "portfoliobackend.js",
+  "scripts": {
+    "start": "node portfoliobackend.js",
+    "dev": "nodemon portfoliobackend.js"
+  },
+  "keywords": [],
+  "author": "Rex S",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.1",
+    "express": "^4.22.1",
+    "mongoose": "^8.23.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "type": "commonjs"
+}
